@@ -1,0 +1,47 @@
+body {
+    /* Add a background color */
+    /* Choose a font */
+    /* Center the game on the page */
+}
+
+header {
+    /* Center the heading */
+}
+
+.pet-container {
+    /* Add a background color */
+    /* Add padding */
+    /* Set a width */
+    /* Round the corners */
+}
+
+.pet-screen {
+    /* Add a background color */
+    /* Add padding */
+    /* Center the content */
+}
+
+#petFace {
+    /* Increase the font size */
+    /* Add spacing */
+}
+
+.stats {
+    /* Add spacing */
+}
+
+.buttons {
+    /* Center the buttons */
+    /* Add spacing between buttons */
+}
+
+button {
+    /* Add padding */
+    /* Remove or style the border */
+    /* Round the corners */
+    /* Change the cursor */
+}
+
+button:hover {
+    /* Change the button appearance on hover */
+}
