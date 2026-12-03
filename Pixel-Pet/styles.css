@@ -1,47 +1,66 @@
 body {
-    /* Add a background color */
-    /* Choose a font */
-    /* Center the game on the page */
+    background-color: #82A0BC;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
 }
 
 header {
-    /* Center the heading */
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+main {
+    display: flex;
+    justify-content: center;
 }
 
 .pet-container {
-    /* Add a background color */
-    /* Add padding */
-    /* Set a width */
-    /* Round the corners */
+    background-color: #304D6D;
+    padding: 20px;
+    width: fit-content;
+    border-radius: 5px;
 }
 
 .pet-screen {
-    /* Add a background color */
-    /* Add padding */
-    /* Center the content */
+    background-color: #a7cced;
+    min-width: 280px;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
 }
 
 #petFace {
-    /* Increase the font size */
-    /* Add spacing */
+    font-size: 24px;
 }
 
 .stats {
-    /* Add spacing */
+    display: flex;
+    justify-content: center;
+    gap: 16px;
 }
 
 .buttons {
-    /* Center the buttons */
-    /* Add spacing between buttons */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
 }
 
 button {
-    /* Add padding */
-    /* Remove or style the border */
-    /* Round the corners */
-    /* Change the cursor */
+    padding: 10px 15px;
+    border: none;
+    background-color: #1e607a;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
 }
 
 button:hover {
-    /* Change the button appearance on hover */
+    background-color: #154558;
 }
